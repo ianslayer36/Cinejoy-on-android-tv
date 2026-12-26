@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.cinejoytv'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.cinejoytv'
+        minSdk 23
+        targetSdk 28
+        versionCode 2
+        versionName '1.1'
+    }
+}
+
+dependencies {
+    // Small Google library: lets tv.js run inside player iframes.
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
