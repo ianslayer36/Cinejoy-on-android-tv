@@ -37,4 +37,5 @@ If your Android tv is slow you should go in the appearance settings and enable r
 Cinejoy TV is an unofficial, independent project and is not affiliated with or endorsed by Cinejoy.pk.
 
 The application only displays the Cinejoy.pk website. All website content belongs to its respective owners.
-`This app is vibe-coded there could be allot of faults`
+
+*This app is vibe-coded there could be allot of faults*
