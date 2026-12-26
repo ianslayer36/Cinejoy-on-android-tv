@@ -6,7 +6,7 @@ It uses Android WebView to display the website in fullscreen and is designed for
 
 ## Features
 - Fullscreen experience
-- TV remote navigation
+- TV remote navigation + pointer
 - HTML5 video playback support
 - Back-button navigation
 - Lightweight WebView-based application
@@ -22,7 +22,45 @@ It uses Android WebView to display the website in fullscreen and is designed for
 5. Find the APK in `app/build/outputs/apk/debug/`.
 
 ### Install a prebuilt APK
-You can also download a prebuilt APK from the GitHub Releases section, if available.
+You can also download a prebuilt APK from the [GitHub Releases](https://github.com/ianslayer36/Cinejoy-on-android-tv/releases).
+
+## Install the APK on your TV
+
+### Method 1: USB
+1. Copy the `.apk` file to a USB drive.
+2. Connect the USB drive to your TV.
+3. Open a file manager on your TV and locate the APK.
+4. Open the APK and follow the installation instructions.
+
+*You may need to allow installation from unknown sources in your TV settings.*
+
+### Method 2: ADB
+1. Enable Developer Options on your TV.
+2. Enable USB debugging or network debugging.
+3. Connect your PC to your TV using ADB.
+4. Install the APK using this command:
+
+```bash
+adb install -r app-debug.apk
+```
+
+## Using the app
+
+After installation, Cinejoy TV should appear on your TV's home screen or in your app list.
+
+Open the app and wait for the website to load. The first launch may take a little longer.
+
+### Navigation
+
+You have two ways to navigate:
+
+- **Remote control:** Use the arrow buttons and OK button to navigate normally.
+- **Pointer mode:** Hold the OK button for approximately 0.6 seconds to show the pointer. Move it using the arrow buttons.
+
+Pointer mode is useful for interacting with elements that are harder to select with normal remote navigation, such as subtitles and captions.
+
+That's it! Enjoy Cinejoy TV.
+
 
 ## Compatibility
 Designed for Android TV devices, including:
