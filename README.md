@@ -1,38 +1,40 @@
-# Cinejoy TV 1.1
+# Cinejoy TV – Cinejoy on Android TV
 
-## Remote controls
-| Button | Action |
-|---|---|
-| D-pad on the site | Move the green highlight between links, buttons and posters |
-| OK | Select |
-| Hold OK (0.6 s), or Menu | Pointer on/off |
-| D-pad with pointer on | Move the pointer (hold to speed up, push an edge to scroll). Never reaches the player |
-| OK with pointer on | Tap at the pointer |
-| D-pad during video, no menu | The player's own seek/volume keys, as before |
-| D-pad with a detected menu open | Move through the menu; no seeking or audio switching |
-| Back | Pointer off, else leave fullscreen, else close menu / leave player, else previous page |
+Cinejoy TV is a lightweight Android TV application that allows you to access [Cinejoy.pk](https://cinejoy.pk/) directly from your TV.
 
-**Subtitles:** hold OK, point at the CC or gear button, press OK, choose the language, press OK, then press Back to hide the pointer.
+It uses Android WebView to display the website in fullscreen and is designed for devices such as the Xiaomi Mi Box, Mi TV Stick and other Android TV devices.
 
-## Limits
-- Menu detection uses common player markup. For an unrecognised menu, use the pointer.
-- Detection inside player iframes needs a reasonably recent Android System WebView. Without it, use the pointer.
-- Main-page navigation away from cinejoy.pk / cinejoy.to is blocked (ad redirects). This would also block an external login page.
-- Resume position depends on the website.
+## Features
+- Fullscreen experience
+- TV remote navigation
+- HTML5 video playback support
+- Back-button navigation
+- Lightweight WebView-based application
+- Performance
 
-## Build
-Android Studio: File > Open > `CinejoyTV`, wait for Gradle Sync (internet needed once to fetch `androidx.webkit`), then Build > Build APK(s).
+## Installation
 
-Command line (Windows): `gradlew.bat assembleDebug` (macOS/Linux: `./gradlew assembleDebug`). Needs SDK Platform 35 and JDK 17 or newer.
+### Build it yourself
+1. Download [Android Studio](https://developer.android.com/studio).
+2. Clone or download this repository.
+3. Open the project in Android Studio.
+4. Build the APK using **Build → Build APK(s)**.
+5. Find the APK in `app/build/outputs/apk/debug/`.
 
-APK: `app/build/outputs/apk/debug/app-debug.apk`
+### Install a prebuilt APK
+You can also download a prebuilt APK from the GitHub Releases section, if available.
 
-## Install with ADB
-1. On the TV: Settings > Device Preferences > About, press OK on Build 7 times, then enable USB/network debugging in Developer options.
-2. `adb connect TV_IP:5555` and accept the prompt on the TV.
-3. `adb install -r app/build/outputs/apk/debug/app-debug.apk`
+## Compatibility
+Designed for Android TV devices, including:
+- Xiaomi Mi TV Stick
+- Xiaomi TV Stick 4K
+- Xiaomi Mi Box
+- Other Android TV boxes
 
-If it reports a signature mismatch, the old app was signed on another computer: `adb uninstall com.example.cinejoytv` first (this erases the app's data).
+## Disclaimer
+If your Android tv is slow you should go in the appearance settings and enable reduce motion 
 
-## Test on the TV
-Browse rows of posters; play a title; seek; turn subtitles on and off; switch audio; enter and leave fullscreen; press Home and return.
+Cinejoy TV is an unofficial, independent project and is not affiliated with or endorsed by Cinejoy.pk.
+
+The application only displays the Cinejoy.pk website. All website content belongs to its respective owners.
+`This app is vibe-coded there could be allot of faults`
